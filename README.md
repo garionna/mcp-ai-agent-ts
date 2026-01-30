@@ -1,6 +1,7 @@
 # AI Agent with MCP & Telegram 🤖
 
-Интеллектуальный помощник, построенный на базе архитектуры ИИ-агента. Бот использует **Model Context Protocol (MCP)** для управления локальной базой данных пользователей и может работать как в консоли, так и через Telegram.
+Интеллектуальный помощник, построенный на базе архитектуры ИИ-агента. Бот использует **Model Context Protocol (MCP)** для управления локальСоздайте файл .env и добавьте:
+ной базой данных пользователей и может работать как в консоли, так и через Telegram.
 
 ## ✨ Основные функции
 - **Автономное мышление:** Бот выполняет сложные цепочки команд (например: найти, создать и сразу отправить уведомление).
@@ -22,32 +23,38 @@
    npm install
 
 
-3. Настройте переменные окружения: Создайте файл .env и добавьте:
+3. Настройте переменные окружения: 
+    Создайте файл .env на основе .env.example и добавьте свои ключи. 
 
-Фрагмент кода
-OPENAI_API_KEY=ваш_ключ_groq
-OPENAI_BASE_URL=[https://api.groq.com/openai/v1](https://api.groq.com/openai/v1)
-OPENAI_MODEL_TOOLS=llama-3.3-70b-versatile
-OPENAI_MODEL_TALK=llama-3.3-70b-versatile
-TELEGRAM_BOT_TOKEN=ваш_токен_бота
+    OPENAI_API_KEY=ваш_ключ_groq
+    OPENAI_BASE_URL=https://api.groq.com/openai/v1
+    OPENAI_MODEL_TOOLS=llama-3.3-70b-versatile
+    OPENAI_MODEL_TALK=llama-3.3-70b-versatile
+    TELEGRAM_BOT_TOKEN=ваш_токен_бота
 
 
 4. Запустите проект:
 
-Для консоли: npx ts-node src/index.ts --console
+    Для консоли: npx ts-node src/index.ts --cli (или npm run dev:cli)
 
-Для Telegram: npx ts-node src/index.ts --telegram (или npm run dev:tg)
+    Для Telegram: npx ts-node src/index.ts --telegram (или npm run dev:tg)
 
 
 
 📋 Доступные инструменты (MCP Tools)
 
-create_user: Создает нового пользователя (требует имя и год).
+    create_user: Создает нового пользователя (требует имя и год).
 
-users_list: Показывает всех участников.
+    users_list: Показывает всех участников.
 
-delete_user_strict: Удаляет конкретного человека по двум параметрам.
+    delete_user_strict: Удаляет конкретного человека по двум параметрам.
 
-clear_users: Полная очистка базы.
+    clear_users: Полная очистка базы.
 
-user_count: Статистика пользователей.
+    user_count: Статистика пользователей.
+
+
+📋 Команды
+    /start — начало работы.
+
+    /reset — сброс истории диалога.

@@ -8,7 +8,8 @@
     "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
     "start": "node dist/index.js",
     "dev:watch": "nodemon --ignore ./dist/ --exec ts-node src/index.ts",
-    "dev:tg": "nodemon --ignore ./dist/ --exec ts-node src/index.ts --telegram",
+    "dev:tg": "nodemon --ignore ./dist/ --exec ts-node src/index.ts --telegram",    
+    "dev:cli": "nodemon --ignore ./dist/ --exec ts-node src/index.ts --cli",
     "mcp": "node dist/mcp/index.js",
     "mcp-inspect": "mcp-inspector yarn mcp"
   },
